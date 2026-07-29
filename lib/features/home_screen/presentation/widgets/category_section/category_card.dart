@@ -42,8 +42,8 @@ class CategoryCard extends StatelessWidget {
 
             if (discountText.isNotEmpty)
               Positioned(
-                top: -2,
-                right: -2,
+                top: 0,
+                right: 1,
                 child: Container(
                   padding: const EdgeInsets.symmetric(
                     horizontal: 8,
