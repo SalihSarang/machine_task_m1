@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:machine_task_m1/bottom_nav/presentation/screens/main_screen.dart';
-import 'package:machine_task_m1/notification_screen/presentation/screens/notification_screen.dart';
+import 'package:machine_task_m1/features/bottom_nav/presentation/screens/main_screen.dart';
 
 void main() {
   runApp(const MyApp());
