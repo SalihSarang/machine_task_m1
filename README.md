@@ -1,10 +1,10 @@
-# Machine Task Flutter Application 🚀
+# Machine Task Flutter Application 
 
 A modern Flutter application implementing **Clean Architecture**, **BLoC Pattern**, and **Dart Isolates** for high-performance background execution and smooth UI rendering.
 
 ---
 
-## 🌟 Key Highlights & Tech Stack
+## Key Highlights & Tech Stack
 
 * **Architecture**: Clean Architecture (Data, Domain, Presentation Layers)
 * **State Management**: `flutter_bloc` / BLoC Pattern
@@ -15,7 +15,7 @@ A modern Flutter application implementing **Clean Architecture**, **BLoC Pattern
 
 ---
 
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 The app follows Clean Architecture principles organized by feature modules:
 
@@ -45,7 +45,7 @@ lib/
 
 ---
 
-## ⚡ Dart Isolates Integration (Notification Screen)
+## Dart Isolates Integration (Notification Screen)
 
 To prevent UI frame drops and keep 60 FPS / 120 FPS animations silky smooth, the **Notification Module** parses incoming remote API JSON payloads inside a **separate Dart Isolate**.
 
@@ -56,7 +56,7 @@ To prevent UI frame drops and keep 60 FPS / 120 FPS animations silky smooth, the
 
 ---
 
-## 🧪 Comprehensive Unit & Widget Testing
+## Comprehensive Unit & Widget Testing
 
 The testing suite explicitly separates **Unit Testing** and **Widget Testing**, adhering to clean code standards (AAA / Given-When-Then patterns, Fixtures, Mocktail, and `bloc_test`):
 
