@@ -10,12 +10,11 @@ class CustomAppbar extends StatelessWidget implements PreferredSizeWidget {
       decoration: BoxDecoration(
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withOpacity(0.06), // Subtle, clean shadow line
+            color: Colors.black.withValues(
+              alpha: 0.06,
+            ), // Subtle, clean shadow line
             blurRadius: 3,
-            offset: const Offset(
-              0,
-              2,
-            ), // Shifts the shadow right beneath the bar
+            offset: const Offset(0, 2),
           ),
         ],
       ),
@@ -50,8 +49,7 @@ class CustomAppbar extends StatelessWidget implements PreferredSizeWidget {
           ),
         ),
         centerTitle: false,
-        elevation:
-            0, // Set to 0 since the parent Container creates the modern shadow
+        elevation: 0,
         backgroundColor: Colors.white,
       ),
     );
